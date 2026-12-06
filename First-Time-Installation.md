@@ -23,13 +23,18 @@
 <p>If you skipped copying <code>models</code>, the download commands for the depth model are at the top of <code>robot_pick/perception/depth.py</code>. YOLO-World downloads itself the first time it runs.</p>
 <h2 data-heading="Start it, in this order, each in its own terminal">Start it, in this order, each in its own terminal</h2>
 <p><strong>9. Plug in the arm</strong> (12 V power on, USB in) and both cameras.</p>
-<p><strong>10. Station</strong>, which must be run from its own folder so it finds <code>station_data</code>:</p>
-<pre><code>cd "$HOME/Documents/My Projects/Hardware Hackathon/norma-core/software/station/bin/station" &#x26;&#x26; ../../../../target/release/station
-</code></pre>
+
+1. Run `cargo build --release` to build the station backend
+2. Run `cargo run --release -- --web` to run the station backend (in its own terminal)
+
 <p><strong>11. Arm API:</strong></p>
 <pre><code>cd "$HOME/Documents/My Projects/Hardware Hackathon/norma-core/software/station/examples/elrobot-ik-api" &#x26;&#x26; STATION_URL=ws://localhost:8889/api IK_PORT=8020 uv run elrobot-ik
 </code></pre>
-<h2 data-heading="Check it before moving anything">Check it before moving anything</h2>
+
+Now follow the Calibration Guide
+
+
+<h2 data-heading="Additional Checks">Checks to run if something isn't working</h2>
 <p><strong>12. Health check.</strong> It should report the station, the arm (calibrated), both cameras and torch as OK:</p>
 <pre><code>cd "$HOME/Documents/My Projects/Hardware Hackathon/norma-core/software/station/examples/robot-pick" &#x26;&#x26; uv run robot-pick doctor
 </code></pre>
