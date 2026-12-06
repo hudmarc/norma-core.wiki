@@ -22,13 +22,13 @@ The order matters: each step uses the ones before it.
 2. Calibrate the cameras with the checkerboard:
 
 ```
-cd "/Users/marc/Documents/My Projects/Hardware Hackathon/norma-core/software/station/examples/robot-pick" && uv run robot-pick calib-capture --fresh
+cd "software/station/examples/robot-pick" && uv run robot-pick calib-capture --fresh
 ```
 ```
-cd "/Users/marc/Documents/My Projects/Hardware Hackathon/norma-core/software/station/examples/robot-pick" && uv run robot-pick calib-solve
+cd "software/station/examples/robot-pick" && uv run robot-pick calib-solve
 ```
 ```
-cd "/Users/marc/Documents/My Projects/Hardware Hackathon/norma-core/software/station/examples/robot-pick" && uv run robot-pick depth-check
+cd "software/station/examples/robot-pick" && uv run robot-pick depth-check
 ```
 
 Then you are ready
