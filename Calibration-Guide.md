@@ -1,5 +1,3 @@
-Everything is already calibrated on this machine: the files below all exist. You only need to redo the steps that match what changed (see "When to redo what" at the end).
-
 ## Where it's stored
 
 | What | Where | Made by |
